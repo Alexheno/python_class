@@ -1,0 +1,5 @@
+temperation = [12.5, 14, 9.5, 17, 21, 19.5, 11]
+
+print("Moyenne :", round(sum(temperation) / len(temperation), 2))
+print("Minimum :", min(temperation))
+print("Maximum :", max(temperation))
